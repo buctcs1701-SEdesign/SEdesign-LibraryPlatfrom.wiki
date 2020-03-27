@@ -10,7 +10,7 @@
 3. 已经接受了GitHub上成为contributor的邀请
 
 
-git教程地址：[廖雪峰的git教程](whttps://www.liaoxuefeng.com/wiki/896043488029600)
+git教程地址：[廖雪峰的git教程](https://www.liaoxuefeng.com/wiki/896043488029600)
 
 ***
 下面我们来继续操作！
