@@ -19,4 +19,14 @@ git教程地址：[廖雪峰的git教程](https://www.liaoxuefeng.com/wiki/89604
 然后进入这个文件夹，右击鼠标，选择git Bash,打开git命令行  
 输入`git init`，这样属于你自己的本地仓库就建好了。
 ## 2. 连接远程库  
-1. 使用`git remote add origin git@github.com:buctcs1701-SEdesign/SEdesign-LibraryPlatfrom.git` 讲远程仓库添加进来
+1. 使用`git remote add origin git@github.com:buctcs1701-SEdesign/SEdesign-LibraryPlatfrom.git` 将远程仓库添加进来
+2. 参考教程的 分支管理->多人协作 内容，创建远程的origin的master到本地（因为本次任务要操作的文件在master里，不需要dev分支），使用`git pull`语句将远程仓库内容pull到本地，过程中可能会出现merge refuse等错误，可以使用`git pull --allow-unrelated-histories`语句。
+## 3. 修改本地库内容
+1. 使用notepad++，打开要求操作的md文件（不建议用记事本，编码方式不一样）添加序号和姓名。参考教程的 Git简介->创建版本库 内容，把文件添加到版本库。文件名称的格式可以是`i\ can\ use\ git.md`，也可以是"i can use git.md"。注意要先git add再git commit，具体见教程。
+## 4. 上传修改文件到远程库
+1. 为了防止提交冲突，先用`git pull`把最新的提交从origin抓下来，本地合并。
+2. 使用`git push origin master`语句把最新内容push到远程库。
+3. 具体参考教程的 分支管理->多人协作 的推送分支。
+## Notes
+1. 本次任务不需要考虑dev分支，但是关于dev的内容要掌握。
+2. 遇到错误之后建议先百度，基本上都能在网上找到解决办法。
