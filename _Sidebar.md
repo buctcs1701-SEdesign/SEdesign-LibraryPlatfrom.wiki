@@ -5,4 +5,5 @@
 ## 一周任务
 [第六周任务](https://github.com/buctcs1701-SEdesign/SEdesign-LibraryPlatfrom/wiki/%E7%AC%AC%E5%85%AD%E5%91%A8-git%E5%B0%8F%E4%BB%BB%E5%8A%A1)
 
-## [FAQ](https://github.com/buctcs1701-SEdesign/SEdesign-LibraryPlatfrom/wiki/FAQ)  
+## [FAQ](https://github.com/buctcs1701-SEdesign/SEdesign-LibraryPlatfrom/wiki/FAQ)
+## 2.遇到下图的问题可能有效的解决方式  
