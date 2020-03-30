@@ -7,4 +7,5 @@
 
 ## [FAQ](https://github.com/buctcs1701-SEdesign/SEdesign-LibraryPlatfrom/wiki/FAQ)
 ## 2.解决git报错 -- Connection reset by [server_ip] port 22
+相关链接：https://blog.csdn.net/zj57356498318/article/details/100513450?depth_1-utm_source=distribute.pc_relevant.none-task&utm_source=distribute.pc_relevant.none-task
 
