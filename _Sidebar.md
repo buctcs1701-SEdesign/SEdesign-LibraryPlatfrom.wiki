@@ -6,6 +6,6 @@
 [第六周任务](https://github.com/buctcs1701-SEdesign/SEdesign-LibraryPlatfrom/wiki/%E7%AC%AC%E5%85%AD%E5%91%A8-git%E5%B0%8F%E4%BB%BB%E5%8A%A1)
 
 ## [FAQ](https://github.com/buctcs1701-SEdesign/SEdesign-LibraryPlatfrom/wiki/FAQ)
-## 2.解决git报错 -- Connection reset by [server_ip] port 22
+## 2.git pull之后报错 Connection reset by [server_ip] port 22
 相关链接：https://blog.csdn.net/zj57356498318/article/details/100513450?depth_1-utm_source=distribute.pc_relevant.none-task&utm_source=distribute.pc_relevant.none-task
 
