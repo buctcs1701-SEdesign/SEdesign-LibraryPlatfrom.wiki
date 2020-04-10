@@ -4,11 +4,11 @@
 [周记格式说明](周记格式说明.md)  
 ## 周记  
 [第六周周记](https://github.com/buctcs1701-SEdesign/SEdesign-LibraryPlatfrom/wiki/%E7%AC%AC%E5%85%AD%E5%91%A8%E5%91%A8%E8%AE%B0%E2%80%94%E2%80%94%E5%BC%80%E5%8F%91%E7%AC%AC%E4%B8%80%E5%91%A8)  
-[第七周周记]（第七周周记.md）
+[第七周周记](第七周周记.md)
 
 ## 会议记录
 [第六周组长会议记录](第八周组长会议记录.md)  
-[第八周组长会议记录](第八周组长会议记录.md) 
+[第八周组长会议记录](第八周组长会议记录.md)  
 ## 一周任务
 [第六周任务](https://github.com/buctcs1701-SEdesign/SEdesign-LibraryPlatfrom/wiki/%E7%AC%AC%E5%85%AD%E5%91%A8-git%E5%B0%8F%E4%BB%BB%E5%8A%A1)
 ## [FAQ](https://github.com/buctcs1701-SEdesign/SEdesign-LibraryPlatfrom/wiki/FAQ)
