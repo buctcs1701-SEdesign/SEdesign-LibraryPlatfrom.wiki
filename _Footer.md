@@ -53,4 +53,4 @@
 
 博物馆导览子系统功能模块
 =======
-[博物馆导览子系统功能模块](https://github.com/buctcs1701-SEdesign/SEdesign-LibraryPlatfrom/blob/master/doc_images/博物馆导览子系统功能模块.jpg)
+![博物馆导览子系统功能模块](https://github.com/buctcs1701-SEdesign/SEdesign-LibraryPlatfrom/blob/master/doc_images/博物馆导览子系统功能模块.jpg)
