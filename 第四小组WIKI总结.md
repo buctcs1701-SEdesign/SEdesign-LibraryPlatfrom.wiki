@@ -4,7 +4,7 @@
 
 ### [第九周第四小组周记](https://github.com/buctcs1701-SEdesign/SEdesign-LibraryPlatfrom/wiki/%E7%AC%AC%E4%B9%9D%E5%91%A8%E7%AC%AC%E5%9B%9B%E5%B0%8F%E7%BB%84%E5%91%A8%E8%AE%B0)
 
-### [第十周第四小组周记]()
+### [第十周第四小组周记](https://github.com/buctcs1701-SEdesign/SEdesign-LibraryPlatfrom/wiki/%E7%AC%AC%E5%8D%81%E5%91%A8%E7%AC%AC%E5%9B%9B%E5%B0%8F%E7%BB%84%E5%91%A8%E8%AE%B0)
 
 ### [第十一周第四小组周记](https://github.com/buctcs1701-SEdesign/SEdesign-LibraryPlatfrom/wiki/%E7%AC%AC%E5%8D%81%E4%B8%80%E5%91%A8%E7%AC%AC%E5%9B%9B%E5%B0%8F%E7%BB%84%E5%91%A8%E8%AE%B0)
 
