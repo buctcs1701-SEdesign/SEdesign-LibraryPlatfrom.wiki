@@ -13,3 +13,5 @@
 ### [后台子系统使用指南](https://github.com/buctcs1701-SEdesign/SEdesign-LibraryPlatfrom/wiki/%E5%90%8E%E5%8F%B0%E5%AD%90%E7%B3%BB%E7%BB%9F%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
 
 ### [第十三周第四小组周记](https://github.com/buctcs1701-SEdesign/SEdesign-LibraryPlatfrom/wiki/%E7%AC%AC%E5%8D%81%E4%B8%89%E5%91%A8%E7%AC%AC%E5%9B%9B%E5%B0%8F%E7%BB%84%E5%91%A8%E8%AE%B0)
+
+### [第十三周第四小组API接口文档](https://github.com/buctcs1701-SEdesign/SEdesign-LibraryPlatfrom/wiki/第四小组API接口文档）
