@@ -1,6 +1,6 @@
 # 目录
 [项目管理计划](https://github.com/buctcs1701-SEdesign/SEdesign-LibraryPlatfrom/wiki/%E7%AE%A1%E7%90%86%E8%AE%A1%E5%88%92)  
-[项目设计初稿](项目设计初稿)  
+[项目设计报告](项目设计报告)  
 [wiki格式说明](wiki格式说明)  
 [需求规格说明](需求规格说明)  
 [周记格式说明](周记格式说明)  
